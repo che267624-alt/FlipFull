@@ -1,8 +1,10 @@
 # Changelog / 更新记录
 
-## [Unreleased] · release preparation / 开源准备
-- Bilingual documentation, third-party notices, build checks, and hands-on test checklist. No runtime, UI, package ID or signing changes.
-- 双语文档、第三方声明、构建检查和实机清单。运行逻辑、UI、包名和签名不变。
+## 0.2.3 (2026-12-05)
+- First publicly distributed APK, signed with the maintainer's long-term key. No runtime logic or UI change from the accepted pilot.
+- Owner tested the signed build on one Galaxy Z Flip7 SM-F766U firmware running One UI 9. Other firmware, Flip8, battery and long-run stability remain unverified.
+- 首个使用维护者长期签名的公开 APK。核心逻辑和界面不变；通过一台 Galaxy Z Flip7（SM-F766U、One UI 9）的用户验收，不扩大兼容范围。
+
 
 ## 0.2.2-events · 2026-12-05 · private pilot / 私测
 - Adaptive launcher icon, gray-green status cards and cover artwork. Kept launch-event handling without polling. Shorter event debounce and parallel read-only window/display checks. User accepted this build on the tested firmware.

@@ -3,7 +3,7 @@
 [English](README.md)
 
 **永久免费、开源、无广告、无追踪。**  
-源码采用 [MIT 许可证](LICENSE)，仓库暂不提供公开 APK。
+源码采用 [MIT 许可证](LICENSE)。 [下载已签名 APK](https://github.com/che267624-alt/FlipFull/releases/tag/v0.2.3)。
 
 One UI 9 外屏应用重开时可能不再铺满。FlipFull 在打开应用时恢复全屏，不做后台轮询。目前仅在一种 Galaxy Z Flip7 固件上实测。
 
@@ -16,7 +16,7 @@ FlipFull 在你从三星原生外屏托盘打开应用时，尝试把它铺满�
 目前仅在一台 Galaxy Z Flip7（SM-F766U、One UI 9、精确测试固件）上验证；其他 Flip7 固件和 Flip8 尚未验证。
 
 ## 使用
-1. 从维护者取得已签名的现有试用 APK，对照校验值。本源码包不含正式签名发布包。
+1. 在 [GitHub Releases](https://github.com/che267624-alt/FlipFull/releases/tag/v0.2.3) 下载 **FlipFull-0.2.3.apk**，对照 **SHA256SUMS.txt** 核对。旧测试版签名不同，需先卸载一次，原设置会清除。
 2. 用无线调试模式启动 [Shizuku](https://shizuku.rikka.app/guide/setup/)，打开 FlipFull 并授权。
 3. 在系统无障碍设置中开启「FlipFull 窗口监听」，回到应用点「开启自动全屏」。
 4. 合盖，从原生外屏托盘打开应用。重启后需重新启动 Shizuku，并重新启用 FlipFull。不要同时运行旧 aShell 脚本。

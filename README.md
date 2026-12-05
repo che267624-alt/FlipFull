@@ -3,7 +3,7 @@
 [简体中文](README.zh-CN.md)
 
 **Free forever. Open source. No ads. No tracking.**  
-Source code under the [MIT License](LICENSE). No official APK is published in this repository.
+Source code under the [MIT License](LICENSE). [Get the signed APK](https://github.com/che267624-alt/FlipFull/releases/tag/v0.2.3).
 
 On One UI 9, apps can reopen on the cover screen without filling it. FlipFull restores fullscreen when an app opens. Tested on one Galaxy Z Flip7 firmware; no background polling.
 
@@ -15,10 +15,10 @@ On One UI 9, a cover-screen app can forget its fullscreen setting. You switch it
 
 FlipFull restores fullscreen when you open an app from the native cover-screen tray. It reacts to Android’s window notifications and checks that the app is actually on the cover screen. It doesn’t keep checking while you’re using the app or while the phone is idle, and it doesn’t simulate taps or read page contents. It uses Shizuku and an opt-in window listener; no root is required.
 
-This has been tested on one Galaxy Z Flip7 (SM-F766U) firmware running One UI 9. Other Flip7 firmware and the Flip8 are not yet verified. This repository contains source code only.
+This has been tested on one Galaxy Z Flip7 (SM-F766U) firmware running One UI 9. Other Flip7 firmware and the Flip8 are not yet verified.
 
 ## Install and use
-1. Obtain the authorized existing pilot from its maintainer, and verify its published checksum before installation. This source package does not ship a signed release.
+1. Download **FlipFull-0.2.3.apk** from [GitHub Releases](https://github.com/che267624-alt/FlipFull/releases/tag/v0.2.3) and verify it against **SHA256SUMS.txt**. The old private pilot uses a different signing key; uninstall it once before installing this release. This clears its settings.
 2. Start [Shizuku](https://shizuku.rikka.app/guide/setup/) on the phone in wireless-debugging mode. Open FlipFull and grant it access.
 3. In Android Accessibility settings, enable **FlipFull 窗口监听**. Return to FlipFull and turn on **开启自动全屏**.
 4. Close the phone and open an eligible app from the native cover tray. After a phone reboot, start Shizuku and enable FlipFull again. Do not run the old aShell script at the same time.

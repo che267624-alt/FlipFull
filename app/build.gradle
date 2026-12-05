@@ -9,8 +9,8 @@ android {
         applicationId 'dev.flipfull.app'
         minSdk 30
         targetSdk 35
-        versionCode 7
-        versionName '0.2.2-events'
+        versionCode 8
+        versionName '0.2.3'
         buildConfigField 'String', 'VERIFIED_FRAMEWORK_SHA256', '"' + verifiedSha + '"'
     }
     buildFeatures { aidl true; buildConfig true }
