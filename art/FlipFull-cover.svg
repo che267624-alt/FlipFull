@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#173e34"/>
+  <circle cx="1040" cy="164" r="390" fill="#1e4b3e"/>
+  <circle cx="1040" cy="164" r="310" fill="none" stroke="#376756" stroke-width="2"/>
+  <circle cx="1040" cy="164" r="244" fill="none" stroke="#376756" stroke-width="2"/>
+  <path d="M80 648H1120" stroke="#5a8270" stroke-width="2"/>
+  <rect x="80" y="94" width="185" height="42" rx="21" fill="#c9edaf"/>
+  <text x="103" y="121" fill="#173e34" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" letter-spacing="2">GALAXY Z FLIP</text>
+  <text x="73" y="350" fill="#fafff6" font-family="DejaVu Sans, sans-serif" font-size="123" font-weight="bold" letter-spacing="-6">FlipFull</text>
+  <text x="83" y="418" fill="#d9e8d8" font-family="DejaVu Sans, sans-serif" font-size="26">Open an app. Fill the cover screen.</text>
+  <text x="83" y="691" fill="#c9edaf" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" letter-spacing="3">WINDOW EVENTS ONLY</text>
+  <text x="1118" y="691" fill="#b0c9b7" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="15" letter-spacing="2">FLIPFULL / 01</text>
+  <g transform="translate(714 150) scale(3.45)">
+    <rect x="5" y="5" width="98" height="98" rx="24" fill="#173e34" stroke="#5a8270" stroke-width="1"/>
+    <rect x="31" y="23" width="46" height="62" rx="5" fill="#378068"/>
+    <rect x="35" y="27" width="38" height="54" rx="4" fill="none" stroke="#e7f2d7" stroke-width="2.8"/>
+    <path d="M39 33Q39 31 41 31H67Q69 31 69 33V51H39Z" fill="#beea9f"/>
+    <circle cx="62" cy="37.5" r="2.5" fill="#173e34"/>
+    <path d="M35 55H73M48 69L43 74M43 69V74H48M60 67L65 62M60 62H65V67" stroke="#e7f2d7" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+<resources>
+<string name="cover_event_label">FlipFull 窗口监听</string>
+<string name="cover_event_description">仅监听应用窗口变化，确认是外屏后切换比例。不读取或记录页面文字，不模拟点击。</string>
+</resources>

@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item><shape><solid android:color="#173E34"/><corners android:radius="24dp"/><size android:width="108dp" android:height="108dp"/></shape></item>
+  <item android:drawable="@drawable/flip_glyph"/>
+</layer-list>

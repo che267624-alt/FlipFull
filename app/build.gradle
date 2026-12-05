@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+def verifiedSha = providers.gradleProperty('flipFullVerifiedFrameworkSha256').getOrElse('').toLowerCase(java.util.Locale.ROOT)
+if (verifiedSha && !(verifiedSha ==~ /[a-f0-9]{64}/)) throw new GradleException('Expected a verified SHA-256')
+android {
+    namespace 'dev.flipfull.app'
+    compileSdk 35
+    buildToolsVersion "35.0.0"
+    defaultConfig {
+        applicationId 'dev.flipfull.app'
+        minSdk 30
+        targetSdk 35
+        versionCode 7
+        versionName '0.2.2-events'
+        buildConfigField 'String', 'VERIFIED_FRAMEWORK_SHA256', '"' + verifiedSha + '"'
+    }
+    buildFeatures { aidl true; buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}
