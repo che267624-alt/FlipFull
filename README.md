@@ -5,7 +5,11 @@
 **Free forever. Open source. No ads. No tracking.**  
 Source code under the [MIT License](LICENSE). No official APK is published in this repository.
 
+On One UI 9, apps can reopen on the cover screen without filling it. FlipFull restores fullscreen when an app opens. Tested on one Galaxy Z Flip7 firmware; no background polling.
+
 ![FlipFull cover graphic](docs/media/cover.png)
+
+## About FlipFull
 
 On One UI 9, a cover-screen app can forget its fullscreen setting. You switch it to fullscreen, close it, and the next time you open it from Samsung’s cover-screen app tray, the unused strip around the cameras is back. You have to switch the display ratio again, even though it’s the same app.
 
