@@ -1,0 +1,43 @@
+name: Verify Android source
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Verify Gradle wrapper
+        run: echo '2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+      - name: Check Android tools
+        run: |
+          test -n "${ANDROID_HOME:-}"
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Run host tests, build unsigned APK and lint
+        run: |
+          bash scripts/test-host.sh
+          bash gradlew --no-daemon :app:assembleRelease :app:lintRelease
+          bash scripts/check-unsigned-apk.sh app/build/outputs/apk/release/app-release-unsigned.apk
+      - name: Prepare unsigned build artifacts
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release-unsigned.apk dist/FlipFull-unsigned-validation.apk
+          cp app/build/reports/lint-results-release.html dist/
+          cp THIRD_PARTY_NOTICES.md dist/
+          cp -r licenses dist/
+          (cd dist && sha256sum FlipFull-unsigned-validation.apk > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: flipfull-unsigned-validation
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
