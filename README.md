@@ -3,11 +3,15 @@
 [简体中文](README.zh-CN.md)
 
 **Free forever. Open source. No ads. No tracking.**  
-Private release-preparation candidate. The source license and public release are pending rights-holder approval.
+Source code under the [MIT License](LICENSE). No official APK is published in this repository.
 
 ![FlipFull cover graphic](docs/media/cover.png)
 
-FlipFull expands an eligible app across the cover screen when it opens from the Samsung cover launcher. It reacts to Android window notifications rather than polling in the background. It neither reads page contents nor simulates screen taps. The current pilot was accepted on one Galaxy Z Flip7 (SM-F766U, One UI 9, exact tested firmware). No other firmware or model has verified support.
+On One UI 9, a cover-screen app can forget its fullscreen setting. You switch it to fullscreen, close it, and the next time you open it from Samsung’s cover-screen app tray, the unused strip around the cameras is back. You have to switch the display ratio again, even though it’s the same app.
+
+FlipFull restores fullscreen when you open an app from the native cover-screen tray. It reacts to Android’s window notifications and checks that the app is actually on the cover screen. It doesn’t keep checking while you’re using the app or while the phone is idle, and it doesn’t simulate taps or read page contents. It uses Shizuku and an opt-in window listener; no root is required.
+
+This has been tested on one Galaxy Z Flip7 (SM-F766U) firmware running One UI 9. Other Flip7 firmware and the Flip8 are not yet verified. This repository contains source code only.
 
 ## Install and use
 1. Obtain the authorized existing pilot from its maintainer, and verify its published checksum before installation. This source package does not ship a signed release.

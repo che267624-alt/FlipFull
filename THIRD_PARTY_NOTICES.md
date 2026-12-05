@@ -1,6 +1,6 @@
 # Third-party notices / 第三方声明
 
-These licenses apply to the listed components regardless of the candidate license for original FlipFull code. / 以下依赖继续遵循各自许可证，不受 FlipFull 原创代码候选许可影响。
+These licenses apply to the listed components regardless of the MIT license for original FlipFull code. / 以下依赖继续遵循各自许可证，不受 FlipFull 原创代码的 MIT 许可影响。
 
 | Component / 组件 | Scope / 范围 | License / 许可 + evidence |
 |---|---|---|
